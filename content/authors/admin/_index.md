@@ -67,9 +67,14 @@ highlight_name: true # Highlight the author in author lists? (true/false)
 
 ### About me ##
 
-I am a computational physicist specializing in soft matter and fluids at interfaces, working at the LIPhy institute in Grenoble, France. In parallel, I serve as the Scientific Secretary of Section 08 of the National Committee.
+My research takes a multimodal, multilingual dimension to language, spoken and signed. 
+I am interested in sign language linguistics, language variation, sociolinguistics, 
+cognitive linguistics, language accessibility, community-based learning, digital 
+literacy for inclusion, and other related fields in general linguistics. 
+My recent investigations have focused on multilingualism, language accessibility,
+sociolinguistics, and the role of iconicity in the visual-spatial modality.
 
-<a href="https://github.com/simongravelle" target="_blank" style="float: right">
+<a href="https://github.com/mayeddie" target="_blank" style="float: right">
   <img src="https://raw.githubusercontent.com/simongravelle/simongravelle.github.io/refs/heads/main/static/img/water-in-polymer.png" alt="Water in polymer - molecular dynamics" width="200">
 </a>
 
